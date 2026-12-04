@@ -1,0 +1,27 @@
+aid: portfolio-sharing
+name: Portfolio Sharing
+description: 'Portfolio Sharing is a company surfaced via the API Evangelist harvest backlog (source:
+  new-submission) and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/portfolio-sharing/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-04'
+modified: '2026-12-04'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://portfoliosharing.com
+- type: Documentation
+  url: https://api.portfoliosharing.com
+x-submission-notes: Portfolio Sharing API submitted via apis.io/add; docs at https://api.portfoliosharing.com
+x-submission-probe: 'docs 200; nx 404; root 200; '
