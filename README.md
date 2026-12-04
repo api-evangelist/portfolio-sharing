@@ -1,4 +1,4 @@
-# PortfolioSharing
+# Portfolio Sharing
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,17 +64,17 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-PortfolioSharing offers an investment portfolio tracking platform that lets users monitor holdings, performance, and dividend income, and optionally share their portfolios with other investors. The service provides tools for exploring portfolio data, connecting with a community of investors, and accessing detailed company information. It emphasizes a connected, transparent view of personal investments and supports sharing insights with peers.
+Portfolio Sharing provides a platform for investors to track their investment portfolios, explore performance metrics, dividend income, and share their portfolio data with other investors. The service offers a comprehensive API that enables developers to integrate portfolio data, transaction history, cash balances, and valuation information into their applications, supporting both read and write operations for portfolio management and analytics.
 
-**Areas:** Portfolio Tracker · Investment App · Financial Data · Community Sharing · Private Access
+**Areas:** Finance · Investment · Portfolio · API · Data
 
-## PortfolioSharing on APIs.io
+## Portfolio Sharing on APIs.io
 
-Everything profiled for PortfolioSharing is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/portfolio-sharing/](https://apis.io/providers/portfolio-sharing/)** — or go straight to one of the APIs or properties below.
+Everything profiled for Portfolio Sharing is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/portfolio-sharing/](https://apis.io/providers/portfolio-sharing/)** — or go straight to one of the APIs or properties below.
 
 ### APIs (1)
 
-- [PortfolioSharing Portfolios API](https://apis.io/apis/portfolio-sharing/portfolio-sharing-portfolios-api/) — The Portfolios API from PortfolioSharing, for portfolios.
+- [Portfolio Sharing Portfolios API](https://apis.io/apis/portfolio-sharing/portfolio-sharing-portfolios-api/) — The Portfolios API from Portfolio Sharing, for portfolios.
 
 ### Published properties
 
@@ -84,7 +84,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [PortfolioSharing Agentic Access](https://apis.io/agentic-access/portfolio-sharing/portfolio-sharing-agentic-access/)
+- [Portfolio Sharing Agentic Access](https://apis.io/agentic-access/portfolio-sharing/portfolio-sharing-agentic-access/)
 
 #### JSON-LD (1)
 
@@ -96,43 +96,44 @@ Linked-data contexts for the provider's vocabulary.
 
 Spectral rulesets for the provider's contracts.
 
-- [PortfolioSharing API Rules](https://apis.io/rules/portfolio-sharing/portfolio-sharing-rules/)
+- [Portfolio Sharing API Rules](https://apis.io/rules/portfolio-sharing/portfolio-sharing-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [PortfolioSharing Authentication](https://apis.io/security/portfolio-sharing/portfolio-sharing-authentication/)
-- [PortfolioSharing Domain Security](https://apis.io/security/portfolio-sharing/portfolio-sharing-domain-security/)
+- [Portfolio Sharing Authentication](https://apis.io/security/portfolio-sharing/portfolio-sharing-authentication/)
+- [Portfolio Sharing Domain Security](https://apis.io/security/portfolio-sharing/portfolio-sharing-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [PortfolioSharing Plans Pricing](https://apis.io/plans/portfolio-sharing/portfolio-sharing-plans-pricing/)
+- [Portfolio Sharing Plans Pricing](https://apis.io/plans/portfolio-sharing/portfolio-sharing-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [PortfolioSharing Rate Limits](https://apis.io/rate-limits/portfolio-sharing/portfolio-sharing-rate-limits/)
+- [Portfolio Sharing Rate Limits](https://apis.io/rate-limits/portfolio-sharing/portfolio-sharing-rate-limits/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://portfoliosharing.com)
-- [Documentation](https://www.portfoliosharing.com/developers/)
+- [Documentation](https://api.portfoliosharing.com)
+- [Getting started](https://www.portfoliosharing.com/developers/)
 - [API reference](https://api.portfoliosharing.com/)
 - [Pricing](https://www.portfoliosharing.com/pricing/)
-- [Support](https://help.portfoliosharing.com)
-- [Blog](https://blog.portfoliosharing.com)
+- [Support](https://help.portfoliosharing.com/)
+- [Blog](https://blog.portfoliosharing.com/)
 - [Terms of service](https://www.portfoliosharing.com/terms/)
 - [Privacy policy](https://www.portfoliosharing.com/privacy/)
 
 ## API Evangelist rating
 
-**Kin Score 52.7** — developing · rubric 0.30.0 · scored 2026-12-04
+**Kin Score 55.1** — strong · rubric 0.30.0 · scored 2026-12-04
 
 | Facet | Score |
 |---|---|
@@ -140,7 +141,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Contract quality | 56.5 |
 | Contract governance | 79.1 |
 | Operational transparency | 24.3 |
-| Developer ergonomics | 42.1 |
+| Developer ergonomics | 54.0 |
 | Access clarity | 48.5 |
 
 **Agent readiness 57.8** — agent-ready (gated down from agent-native)
@@ -182,7 +183,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for PortfolioSharing: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Portfolio Sharing: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
